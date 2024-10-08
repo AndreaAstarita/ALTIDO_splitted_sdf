@@ -56,27 +56,28 @@ define(['N/log', 'N/record', 'N/recordContext', 'N/search', "N/task", "N/runtime
 
             var ssTitle = requestBody.title;
 
-            //aggiunta titolo response
-            switch (rectype) {
-                case "customsearch_gold_scad_vend":
-                    ssTitle = "SCADENZIARI VEND"
-                    break;
-                case "customsearch_gold_scad_cust":
-                    ssTitle = "SCADENZIARI CUST"
-                    break;
-                case "customsearchgold_tesoreria_pianodeiconti":
-                    ssTitle = "PIANO DEI CONTI"
-                    break;
-                case "customsearchgold_tesoreria_vendor":
-                    ssTitle = "ANAGRAFICHE FORNITORI"
-                    break;
-                case "customsearchgold_tesoreria_customer":
-                    ssTitle = "ANAGRAFICHE CLIENTI"
-                    break;
-                default:
-                    log.error("ssTitle non presente")
-            }
+            // //aggiunta titolo response
+            // switch (rectype) {
+            //     case "customsearch_gold_scad_vend":
+            //         ssTitle = "SCADENZIARI VEND"
+            //         break;
+            //     case "customsearch_gold_scad_cust":
+            //         ssTitle = "SCADENZIARI CUST"
+            //         break;
+            //     case "customsearchgold_tesoreria_pianodeiconti":
+            //         ssTitle = "PIANO DEI CONTI"
+            //         break;
+            //     case "customsearchgold_tesoreria_vendor":
+            //         ssTitle = "ANAGRAFICHE FORNITORI"
+            //         break;
+            //     case "customsearchgold_tesoreria_customer":
+            //         ssTitle = "ANAGRAFICHE CLIENTI"
+            //         break;
+            //     default:
+            //         log.error("ssTitle non presente")
+            // }
 
+            ssTitle = rectype;
             log.debug("ssTitle", ssTitle);
 
             /*
